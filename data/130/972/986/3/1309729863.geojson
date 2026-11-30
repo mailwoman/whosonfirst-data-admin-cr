@@ -28,6 +28,12 @@
     "lbl:bbox":"-84.49015,10.39703,-84.45015,10.43703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069960731913: \"bec4013c-9634-419a-a490-4f086daf27ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3622373
+        "gn:id":3622373,
+        "ovtr:id":"bec4013c-9634-419a-a490-4f086daf27ec"
     },
     "wof:country":"CR",
     "wof:geomhash":"c2c132212b733162903bcee0d15a4e29",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309729863,
-    "wof:lastmodified":1566708846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platanal",
     "wof:parent_id":421183457,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.63064,10.27067,-83.59064,10.31067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115295601531: \"31f7ce96-0732-4702-b341-30b897ff9129\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3621082
+        "gn:id":3621082,
+        "ovtr:id":"31f7ce96-0732-4702-b341-30b897ff9129"
     },
     "wof:country":"CR",
     "wof:geomhash":"10b25d249e0cb3f181778c6bad539b5f",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1260275771,
-    "wof:lastmodified":1566708816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Franca",
     "wof:parent_id":421204091,
     "wof:placetype":"locality",

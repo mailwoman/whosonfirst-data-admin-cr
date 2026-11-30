@@ -28,6 +28,12 @@
     "lbl:bbox":"-85.34163,10.0142,-85.30163,10.0542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826965255945: \"ec913c8e-bf2b-41be-822e-d5804b856715\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3621376
+        "gn:id":3621376,
+        "ovtr:id":"ec913c8e-bf2b-41be-822e-d5804b856715"
     },
     "wof:country":"CR",
     "wof:geomhash":"4a8b59c1a0d75bd4fbfdfb1ab688a819",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209326303,
-    "wof:lastmodified":1566708802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tacanis",
     "wof:parent_id":85632487,
     "wof:placetype":"locality",

@@ -13,6 +13,12 @@
     "lbl:bbox":"-83.72336,9.79135,-83.68336,9.83135",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986907448350: \"9452ea0e-7bfa-49f3-bed2-dcae4d296984\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -246,6 +252,7 @@
     "wof:concordances":{
         "gn:id":3622466,
         "gp:id":59004,
+        "ovtr:id":"9452ea0e-7bfa-49f3-bed2-dcae4d296984",
         "qs_pg:id":149501,
         "wd:id":"Q3898816"
     },
@@ -262,7 +269,7 @@
         }
     ],
     "wof:id":421179397,
-    "wof:lastmodified":1566708894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pejibaye",
     "wof:parent_id":421170047,
     "wof:placetype":"locality",

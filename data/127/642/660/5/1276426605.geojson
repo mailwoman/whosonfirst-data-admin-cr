@@ -28,6 +28,12 @@
     "lbl:bbox":"-84.21923,9.62569,-84.17923,9.66569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162388464697: \"9ff62c53-285d-4ce3-813c-47d2b45223d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3624799
+        "gn:id":3624799,
+        "ovtr:id":"9ff62c53-285d-4ce3-813c-47d2b45223d0"
     },
     "wof:country":"CR",
     "wof:geomhash":"b3d1db7eb197bef0b604b0b80636b44f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276426605,
-    "wof:lastmodified":1566708780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bajos Bijagual",
     "wof:parent_id":421167829,
     "wof:placetype":"locality",

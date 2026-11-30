@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.3399,9.02701,-83.2999,9.06701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548963671032: \"a0fd6978-cbfe-401e-b063-2fd912aff4ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3623910
+        "gn:id":3623910,
+        "ovtr:id":"a0fd6978-cbfe-401e-b063-2fd912aff4ec"
     },
     "wof:country":"CR",
     "wof:geomhash":"e119b16b571d329cf0c67fb51748838f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242772275,
-    "wof:lastmodified":1566708915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doboncragua",
     "wof:parent_id":1108693653,
     "wof:placetype":"locality",

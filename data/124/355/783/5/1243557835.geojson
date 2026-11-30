@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.97879,9.72268,-83.93879,9.76268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884558769578: \"9ff1e233-e7c3-4b23-ae9a-df5885e1997f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3621122
+        "gn:id":3621122,
+        "ovtr:id":"9ff1e233-e7c3-4b23-ae9a-df5885e1997f"
     },
     "wof:country":"CR",
     "wof:geomhash":"846ada685e3ab169dd5f3b97f8b61140",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243557835,
-    "wof:lastmodified":1566708908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vara de Roble",
     "wof:parent_id":1108693655,
     "wof:placetype":"locality",

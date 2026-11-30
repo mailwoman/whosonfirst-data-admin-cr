@@ -28,6 +28,12 @@
     "lbl:bbox":"-83.19295,9.98597,-83.15295,10.02597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309567159417: \"fcdd6c01-c6ba-48b5-bb5e-d871f5733c5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -160,7 +166,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3624584
+        "gn:id":3624584,
+        "ovtr:id":"fcdd6c01-c6ba-48b5-bb5e-d871f5733c5a"
     },
     "wof:country":"CR",
     "wof:geomhash":"ece001cf5eb54e73805b2cea139e519c",
@@ -174,7 +181,7 @@
         }
     ],
     "wof:id":1293586757,
-    "wof:lastmodified":1566708771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buffalo",
     "wof:parent_id":421188065,
     "wof:placetype":"locality",
